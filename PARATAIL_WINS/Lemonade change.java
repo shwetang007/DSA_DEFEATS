@@ -1,5 +1,5 @@
 
-
+// this a dp question
 
 sol class Solution {
     public boolean lemonadeChange(int[] bills) {
